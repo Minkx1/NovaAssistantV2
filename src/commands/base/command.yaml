@@ -1,0 +1,76 @@
+list:
+  - command:
+      action: speak
+    voice:
+      sounds:
+        - stupid
+    phrases:
+      - you are a fool
+      - you are a moron
+      - you are stupid
+      - you are dumb
+
+  - command:
+      action: speak
+    voice:
+      sounds:
+        - thanks
+    phrases:
+      - thank you
+      - well done
+      - respect
+      - you are super
+      - great job
+      - you are awesome
+      - you did really well
+      - you are really awesome
+      - you are amazing
+
+  - command:
+      action: speak
+    voice:
+      sounds:
+        - joke1
+        - joke2
+        - joke3
+        - joke4
+        - joke5
+    phrases:
+      - tell me a joke
+      - make me laugh
+      - make a joke
+      - joke
+      - tell a joke
+      - cheer me up
+      - something funny
+      - lift my mood
+      - I am bored
+      - I want a joke
+      - I want to hear a joke
+      - joke around
+      - tell me something funny
+      - tell something funny
+      - I want to laugh
+
+  - command:
+      action: speak
+    voice:
+      sounds:
+        - thanks
+    phrases:
+      - thank you
+      - well done
+      - respect
+      - you are super
+      - great job
+      - you are awesome
+      - you did really well
+      - you are really awesome
+      - you are amazing
+      - great joke
+      - very funny
+      - you made me laugh
+      - funny joke
+      - hilarious joke
+      - that was fun
+      - interesting joke
