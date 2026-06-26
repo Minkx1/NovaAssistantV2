@@ -1,0 +1,6 @@
+{
+    "wakewords": {
+        "Hey Livekit" : "hey_livekit.onnx",
+        "Nova": "Nova.onnx"
+    }
+}

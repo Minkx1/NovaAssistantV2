@@ -1,0 +1,5 @@
+livekit-wakeword[listener]
+vosk
+pyaudio
+# torch
+# sounddevice
